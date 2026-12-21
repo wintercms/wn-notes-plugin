@@ -6,3 +6,4 @@
 "1.0.4": "Added French translation"
 "1.0.5": "Added Spanish translation"
 "1.0.6": "Added an example of extending third party plugins to the README"
+"1.0.7": "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
